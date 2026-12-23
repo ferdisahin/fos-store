@@ -1,0 +1,139 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "id": "radio",
+      "version": "1.0.0",
+      "format": 1,
+      "name": {
+        "tr": "Radyo",
+        "en": "Radio",
+        "de": "Radio",
+        "zh": "电台"
+      },
+      "summary": {
+        "tr": "Dünyanın her yerinden binlerce internet radyosu.",
+        "en": "Thousands of internet radio stations from all over the world.",
+        "de": "Tausende Internetradios aus aller Welt.",
+        "zh": "来自世界各地的数千个网络电台。"
+      },
+      "notice": "radio-browser.info",
+      "icon": "radio",
+      "colors": [
+        "#a8481c",
+        "#4a1c12"
+      ],
+      "abilities": [
+        "browse"
+      ],
+      "url": "https://github.com/ferdisahin/fos-app-radio/releases/download/v1.0.0/radio-1.0.0.tar",
+      "size": 71680,
+      "sha256": "d37c5dbc3eb6dee1b779c175dc230b41451871ae17148a77b7a50e6267f355a8"
+    },
+    {
+      "id": "tmdb",
+      "version": "1.0.0",
+      "format": 1,
+      "name": "TMDB",
+      "summary": {
+        "tr": "Film ve dizilerin afişleri, özetleri, puanları ve bölüm adları.",
+        "en": "Posters, summaries, ratings and episode names of films and series.",
+        "de": "Plakate, Beschreibungen, Bewertungen und Folgennamen für Filme und Serien.",
+        "zh": "电影和剧集的海报、简介、评分和分集名称。"
+      },
+      "notice": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
+      "icon": "film",
+      "colors": [
+        "#0d5a78",
+        "#06283c"
+      ],
+      "abilities": [
+        "films",
+        "check"
+      ],
+      "settings": [
+        {
+          "id": "key",
+          "secret": true,
+          "required": true,
+          "limit": 399,
+          "name": {
+            "tr": "API Anahtarı",
+            "en": "API Key",
+            "de": "API-Schlüssel",
+            "zh": "API 密钥"
+          },
+          "hint": {
+            "tr": "themoviedb.org hesabı, Ayarlar, API bölümündeki ücretsiz anahtar",
+            "en": "The free key of your themoviedb.org account, under Settings, API",
+            "de": "Der kostenlose Schlüssel deines Kontos bei themoviedb.org, unter Einstellungen, API",
+            "zh": "themoviedb.org 账户的“设置 – API”中的免费密钥"
+          }
+        }
+      ],
+      "url": "https://github.com/ferdisahin/fos-app-tmdb/releases/download/v1.0.0/tmdb-1.0.0.tar",
+      "size": 71680,
+      "sha256": "6ced76be0e3bbf51b2309f8c120dd2bd6a1e5b1d4a8cd62aadaa8b137a8969b6"
+    },
+    {
+      "id": "opensubtitles",
+      "version": "1.0.0",
+      "format": 1,
+      "name": "OpenSubtitles",
+      "summary": {
+        "tr": "Film ve diziler için internetten altyazı bulur ve indirir.",
+        "en": "Finds and downloads subtitles for films and series.",
+        "de": "Findet und lädt Untertitel für Filme und Serien.",
+        "zh": "为电影和剧集查找并下载字幕。"
+      },
+      "notice": "Subtitles provided by OpenSubtitles.com",
+      "icon": "subtitles",
+      "colors": [
+        "#3d6b2c",
+        "#1a3216"
+      ],
+      "abilities": [
+        "subtitles",
+        "check"
+      ],
+      "settings": [
+        {
+          "id": "user",
+          "limit": 63,
+          "name": {
+            "tr": "Kullanıcı Adı",
+            "en": "User Name",
+            "de": "Benutzername",
+            "zh": "用户名"
+          },
+          "hint": {
+            "tr": "OpenSubtitles.com hesabın. Hesapsız günde birkaç altyazı indirilebilir.",
+            "en": "Your OpenSubtitles.com account. Without one, a few subtitles a day are possible.",
+            "de": "Dein Konto bei OpenSubtitles.com. Ohne Konto sind einige Untertitel am Tag möglich.",
+            "zh": "您的 OpenSubtitles.com 账户。没有账户时每天可下载少量字幕。"
+          }
+        },
+        {
+          "id": "password",
+          "secret": true,
+          "limit": 127,
+          "name": {
+            "tr": "Parola",
+            "en": "Password",
+            "de": "Passwort",
+            "zh": "密码"
+          },
+          "hint": {
+            "tr": "OpenSubtitles.com hesabının parolası",
+            "en": "The password of your OpenSubtitles.com account",
+            "de": "Das Passwort deines Kontos bei OpenSubtitles.com",
+            "zh": "您的 OpenSubtitles.com 账户密码"
+          }
+        }
+      ],
+      "url": "https://github.com/ferdisahin/fos-app-opensubtitles/releases/download/v1.0.0/opensubtitles-1.0.0.tar",
+      "size": 81920,
+      "sha256": "1f88eadfc4f0fa53efe4cb0e723638abc10d1bad6771aecf2abd3c07372052d4"
+    }
+  ]
+}
