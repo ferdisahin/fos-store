@@ -31,6 +31,35 @@
       "sha256": "616941bb2f0968af26dce7f68bfb3c49f60bccfcc524f8bf37944b3111f36c1b"
     },
     {
+      "id": "cast",
+      "version": "1.0.0",
+      "format": 2,
+      "name": {
+        "tr": "FOS Cast",
+        "en": "FOS Cast",
+        "de": "FOS Cast",
+        "zh": "FOS Cast"
+      },
+      "summary": {
+        "tr": "iPhone, iPad, Mac, Android ve Windows ekranını televizyonda göster.",
+        "en": "Show the screen of iPhone, iPad, Mac, Android and Windows on the TV.",
+        "de": "Zeigt den Bildschirm von iPhone, iPad, Mac, Android und Windows auf dem Fernseher.",
+        "zh": "在电视上显示 iPhone、iPad、Mac、Android 和 Windows 的屏幕。"
+      },
+      "notice": "UxPlay",
+      "icon": "cast",
+      "colors": [
+        "#7a5cff",
+        "#4a2fd0"
+      ],
+      "abilities": [
+        "cast"
+      ],
+      "url": "https://github.com/ferdisahin/fos-app-cast/releases/download/v1.0.0/cast-1.0.0.tar",
+      "size": 13537280,
+      "sha256": "4243b74d7aec7068c09cd188fc8cec6348cdb9092c278b6ba23af5968fd8aad5"
+    },
+    {
       "id": "radio",
       "version": "1.0.0",
       "format": 1,
