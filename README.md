@@ -2,6 +2,7 @@
 
 The list of apps for [FOS TV](https://github.com/ferdisahin/fos-tv). `catalog.json` is what devices read. It is written by `tools/make-app.py` from the packages, and names the address, size and SHA-256 of each one.
 
+- [Browser](https://github.com/ferdisahin/fos-app-browser), for FOS TV 0.9.7 or later
 - [Radio](https://github.com/ferdisahin/fos-app-radio)
 - [TMDB](https://github.com/ferdisahin/fos-app-tmdb)
 - [OpenSubtitles](https://github.com/ferdisahin/fos-app-opensubtitles)
