@@ -7,3 +7,4 @@ The list of apps for [FOS TV](https://github.com/ferdisahin/fos-tv). `catalog.js
 - [Radio](https://github.com/ferdisahin/fos-app-radio)
 - [TMDB](https://github.com/ferdisahin/fos-app-tmdb)
 - [OpenSubtitles](https://github.com/ferdisahin/fos-app-opensubtitles)
+- [Trakt](https://github.com/ferdisahin/fos-app-trakt), for FOS TV 0.9.13 or later

@@ -194,6 +194,30 @@
       "url": "https://github.com/ferdisahin/fos-app-opensubtitles/releases/download/v1.0.0/opensubtitles-1.0.0.tar",
       "size": 92160,
       "sha256": "13637b11fb03a38267182b41b830a1f67dd8cf0aaef3c9991762035cfd29ced9"
+    },
+    {
+      "id": "trakt",
+      "version": "1.0.0",
+      "format": 3,
+      "name": "Trakt",
+      "summary": {
+        "tr": "İzlediğin film ve bölümleri Trakt hesabına kendiliğinden kaydeder.",
+        "en": "Records the films and episodes that you watch in your Trakt account.",
+        "de": "Trägt gesehene Filme und Folgen in dein Trakt-Konto ein.",
+        "zh": "自动将您观看的电影和剧集记录到 Trakt 账户。"
+      },
+      "notice": "FOS TV uses Trakt but is not endorsed or certified by Trakt.",
+      "icon": "play",
+      "colors": [
+        "#b03ad6",
+        "#e0304a"
+      ],
+      "abilities": [
+        "history"
+      ],
+      "url": "https://github.com/ferdisahin/fos-app-trakt/releases/download/v1.0.0/trakt-1.0.0.tar",
+      "size": 71680,
+      "sha256": "8e7004d91206a1552e1a3a886d04f38c4b4f9272b33afbb156fc48b3e1399bda"
     }
   ]
 }
