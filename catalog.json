@@ -3,7 +3,7 @@
   "apps": [
     {
       "id": "browser",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "format": 1,
       "name": {
         "tr": "Tarayıcı",
@@ -26,9 +26,9 @@
       "abilities": [
         "screen"
       ],
-      "url": "https://github.com/ferdisahin/fos-app-browser/releases/download/v1.0.0/browser-1.0.0.tar",
+      "url": "https://github.com/ferdisahin/fos-app-browser/releases/download/v1.0.1/browser-1.0.1.tar",
       "size": 150210560,
-      "sha256": "616941bb2f0968af26dce7f68bfb3c49f60bccfcc524f8bf37944b3111f36c1b"
+      "sha256": "aa4226bc0a52168e8baf3598ba3447e7bebdebed5a9e57da94ef238a21859b80"
     },
     {
       "id": "cast",
