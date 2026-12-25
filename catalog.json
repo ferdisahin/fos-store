@@ -60,6 +60,63 @@
       "sha256": "4243b74d7aec7068c09cd188fc8cec6348cdb9092c278b6ba23af5968fd8aad5"
     },
     {
+      "id": "player",
+      "version": "1.0.0",
+      "format": 4,
+      "name": {
+        "tr": "Player",
+        "en": "Player",
+        "de": "Player",
+        "zh": "Player"
+      },
+      "summary": {
+        "tr": "DVD, Blu-ray, müzik CD'si ve ISO oynatır; korumasız diskleri kitaplığına kopyalar.",
+        "en": "Plays DVD, Blu-ray, audio CD and ISO, and copies unprotected discs to your library.",
+        "de": "Spielt DVD, Blu-ray, Audio-CD und ISO und kopiert ungeschützte Discs in deine Mediathek.",
+        "zh": "播放 DVD、蓝光、音乐 CD 和 ISO，并将无保护的光盘复制到媒体库。"
+      },
+      "icon": "disc",
+      "colors": [
+        "#ff8a3c",
+        "#d6421e"
+      ],
+      "abilities": [
+        "disc"
+      ],
+      "url": "https://github.com/ferdisahin/fos-app-player/releases/download/v1.0.0/player-1.0.0.tar",
+      "size": 276480,
+      "sha256": "42bb08a30efc4ee2a693c8a05f825f01ba812c936cd8132b7123b9e4f88e5912"
+    },
+    {
+      "id": "games",
+      "version": "1.0.0",
+      "format": 5,
+      "name": {
+        "tr": "Oyun Merkezi",
+        "en": "Game Center",
+        "de": "Spielezentrum",
+        "zh": "游戏中心"
+      },
+      "summary": {
+        "tr": "Klasik konsol oyunlarını oyun kolu ya da kumandayla televizyonda oyna. Bıraktığın yerden devam edersin.",
+        "en": "Play classic console games on the TV with a controller or the remote, and go on where you left off.",
+        "de": "Spiele klassische Konsolenspiele auf dem Fernseher, mit Controller oder Fernbedienung, und mach dort weiter, wo du warst.",
+        "zh": "用手柄或遥控器在电视上玩经典主机游戏，并从上次的位置继续。"
+      },
+      "notice": "libretro",
+      "icon": "game",
+      "colors": [
+        "#7c60ff",
+        "#462cbe"
+      ],
+      "abilities": [
+        "games"
+      ],
+      "url": "https://github.com/ferdisahin/fos-app-games/releases/download/v1.0.0/games-1.0.0.tar",
+      "size": 17489920,
+      "sha256": "a8cb3880fd8bb8fe6e4181d9f2a1c8f09404e3ce885f9e4ede6387ab72d2b2d1"
+    },
+    {
       "id": "radio",
       "version": "1.0.0",
       "format": 1,
